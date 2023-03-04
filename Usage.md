@@ -27,4 +27,16 @@ XpBank comes several commands that let you navigate the features of the plugin. 
 
 `/xpbank deposit max` - Deposits either all of the experience held by your player, or until the bank is full. 
 
-`/xpbank withdraw` - 
+`/xpbank withdraw <amount> [levels/points]` - Withdraws`<amount>` experience points from the bank, or `<amount>` levels into the bank depending on what value is put for `[levels/points]`. If unspecified, experience points will be withdrawn.
+
+`/xpbank withdraw max` - Withdraws either all of the experience in the bank, or until the player reaches the maximum the plugin allows.
+
+`/xpbank pay <player> <amount>` - Pays `<player>` `<amount>` of experience points from your bank to theirs.
+
+**Admin commands** - These commands can only be run by operators or players with the permission `xpbank.admin`
+
+`/xpbank set <player> <amount>` - Sets `<player>`'s bank balance to `<amount>`
+
+`/xpbank add <player> <amount>` - Adds `<amount>` to `<player>`'s bank balance.
+
+`/xpbank remove <player> <amount>` - Removes `<amount>` from `<player>`'s bank balance.
