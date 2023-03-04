@@ -15,6 +15,16 @@ You've intalled XpBank, great! Now what?
 
 First, let's go over some notation for commands in case you aren't familiar.
 
+A command will be composed of the command itself (ex: `/xpbank`), and a set of arguments.
+
+Those arguments will be either: 
+
+A word (ex:`deposit`) 
+
+A required value surrounded by `<` and `>`, the type of value is specified in the text between `<` and `>` (ex: `<player>` must be replaced by a player's name) 
+
+An optional value surrounded by `[` and `]`, these values are not required for the command to be run but can add extra options (ex: `[points/levels]` where you can enter either `points` or `levels` but don't have to)
+
 XpBank comes several commands that let you navigate the features of the plugin. We're going to start by looking at the command you'll probably use the most: `/xpbank`
 ### /xpbank
 `/xpbank` - This command will either: Output the amount of xp you have stored into your chat **or** open the XpBank GUI. To control what this command does just change the value of `guiMenu` in the [configuration](https://github.com/ACM02/XpBank/wiki/Configuration).
@@ -46,3 +56,5 @@ XpBank comes several commands that let you navigate the features of the plugin. 
 
 ### /xpbal
 `/xpbal <player>` - Sends a message to your chat containing `<player>`'s bank balance. This command can be disabled in [configuration](https://github.com/ACM02/XpBank/wiki/Configuration).
+
+## GUI
