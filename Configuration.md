@@ -1,2 +1,2 @@
-**# XpBank configuration options**
+# **XpBank configuration options**
 ***
