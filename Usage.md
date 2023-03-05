@@ -58,3 +58,6 @@ XpBank comes several commands that let you navigate the features of the plugin. 
 `/xpbal <player>` - Sends a message to your chat containing `<player>`'s bank balance. This command can be disabled in [configuration](https://github.com/ACM02/XpBank/wiki/Configuration).
 
 ## GUI
+XpBank offers all of the functions of the non-admin `/xpbank` commands in a convenient GUI menu~
+
+In the GUI you can find a deposit menu, withdraw menu, and information about how much experience the player is holding and has stored
