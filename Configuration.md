@@ -69,7 +69,31 @@ XpBank offers customization for the GUI interface as well. All items in any can 
 ### Deposit menu
 
 `gui.deposit-menu.name` - The name used for the deposit menu
-`gui.deposit-menu.name` - The name used for the deposit menu
-`gui.deposit-menu.name` - The name used for the deposit menu
+
+`gui.deposit-menu.25-percent` - The item used to deposit 25% of the player's experience.
+`gui.deposit-menu.50-percent` - The item used to deposit 50% of the player's experience.
+`gui.deposit-menu.75-percent` - The item used to deposit 75% of the player's experience.
+`gui.deposit-menu.100-percent` - The item used to deposit 100% of the player's experience.
+
+`gui.deposit-menu.1-level` - The item used to deposit 1 level of the player's experience.
+`gui.deposit-menu.5-levels` - The item used to deposit 5 levels of the player's experience.
+`gui.deposit-menu.10-levels` - The item used to deposit 10 levels of the player's experience.
+`gui.deposit-menu.15-levels` - The item used to deposit 15 levels of the player's experience.
+
+`gui.deposit-menu.max` - The item used to deposit the maximum experience the player can deposit.
 
 ### Withdraw menu
+
+`gui.deposit-menu.name` - The name used for the deposit menu
+
+`gui.withdraw-menu.25-percent` - The item used to deposit 25% of the player's XpBank balance.
+`gui.withdraw-menu.50-percent` - The item used to deposit 50% of the player's XpBank balance.
+`gui.withdraw-menu.75-percent` - The item used to deposit 75% of the player's XpBank balance.
+`gui.withdraw-menu.100-percent` - The item used to deposit 100% of the player's XpBank balance.
+
+`gui.withdraw-menu.1-level` - The item used to withdraw 1 level from the XpBank.
+`gui.withdraw-menu.5-levels` - The item used to withdraw 5 levels from the XpBank.
+`gui.withdraw-menu.10-levels` - The item used to withdraw 10 levels of from the XpBank.
+`gui.withdraw-menu.15-levels` - The item used to withdraw 15 levels of from the XpBank.
+
+`gui.withdraw-menu.max` - The item used to withdraw the maximum experience the player can withdraw.
