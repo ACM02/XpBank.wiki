@@ -258,11 +258,15 @@ There are 5 values in `config.yml` that control some of the basic functionality 
 
 `maxXpHeld` - This is the maximum amount of experience that can be held by a player. Note: This does NOT have ANY effect on experience gained through any means other than through the bank.
 
-'seePlayerBalances' - `true`/`false` value which enables or disables the `/xpbal` command 
+`seePlayerBalances` - `true`/`false` value which enables or disables the `/xpbal` command 
 
-'topXpCommand' - `true`/`false` value which enables or disables the `/topxp` command 
+`topXpCommand` - `true`/`false` value which enables or disables the `/topxp` command 
 
-'guiMenu' - `true`/`false` value which enables or disables the GUI menu, this controls the behavior of `/xpbank` 
+`guiMenu` - `true`/`false` value which enables or disables the GUI menu, this controls the behavior of `/xpbank` 
+
+`update-message` - Toggles the message sent to admins about available plugin updates
+
+`notify-on-admin-balance-change` - Toggles if the plugin notifies users when an admin modifies their balance with admin commands
 
 ## Placeholders
 XpBank has a set of special placeholders that can be used in messages and items in the `config.yml` file. They are:
