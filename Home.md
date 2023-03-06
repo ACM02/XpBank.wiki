@@ -1,6 +1,5 @@
 # **Welcome to the XpBank wiki!**
 ***
-**Special note:** This documentation is for version 1.10 and has not been updated for release 1.11
 ## **Pages**
 [API](https://github.com/ACM02/XpBank/wiki/API)
 
