@@ -301,6 +301,9 @@ Several of the messages in XpBank can be customized as well, all of these messag
 ## GUI
 XpBank offers customization for the GUI interface as well. All items in any can be edited, which includes: (Placeholders can be used in the `display-name` and `lore` of the items, player specific ones can be used in `gui.main-menu.xp-stored` and `gui.main-menuxp-held`)
 
+**Note:** If you make 2 items identical to one another in the same menu the plugin will not be able to 
+determine which is which and will break
+
 ### Main menu
 
 `gui.main-menu.name` - The name used for the main menu.
