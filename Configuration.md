@@ -2,6 +2,8 @@
 ***
 XpBank comes with several configuration options which can be edited in the `config.yml` file under the `XpBank` folder located in the `plugins` directory of your server after you run it with XpBank installed.
 
+In any place where there is text you can also use color codes such as `&a` to change the color of the text in-game
+
 <details>
   <summary>Default config.yml file</summary>
   
