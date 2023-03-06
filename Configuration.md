@@ -26,9 +26,17 @@ XpBank has a set of special placeholders that can be used in messages and items 
 
 `%MAX_XP_STORED` - This will be replaced with the value in `maxXpStored`.
 
-`%XP_HELD` - This will be replaced by the amount of experience a given player is holding. This placeholder will not work in all places as some do not have player information.
+### Player specific
 
-`%XP_STORED` - This will be replaced by the amount of experience a given player has in the XpBank. This placeholder will not work in all places as some do not have player information.
+These placeholders will not work in all places as player information is sometimes not connected to a placeholder.
+
+`%XP_HELD` - This will be replaced by the amount of experience a given player is holding. 
+
+`%XP_STORED` - This will be replaced by the amount of experience a given player has in the XpBank.
+
+`%TOTAL_XP%` - This will be replaced by the experience held by a player plus their experience stored in the XpBank. 
+
+`%TOTAL_XP_LEVEL` - This will be replaced by the experience held by a player plus their experience stored in the XpBank converted to a number of experience levels.
 
 ## Message configuration
 Several of the messages in XpBank can be customized as well, all of these messages will support all placeholders listed above.
@@ -44,13 +52,24 @@ Several of the messages in XpBank can be customized as well, all of these messag
 `messages.exceeds-store-limit` - Message sent to player if a player tries to store more than the maximum xp
 
 ## GUI
-XpBank offers customization for the GUI interface as well. All items in the main menu can be edited, which includes: (Placeholders can be used in the `display-name` and `lore` of the items, player specific ones can be used in `xp-stored` and `xp-held`)
+XpBank offers customization for the GUI interface as well. All items in any can be edited, which includes: (Placeholders can be used in the `display-name` and `lore` of the items, player specific ones can be used in `gui.main-menu.xp-stored` and `gui.main-menuxp-held`)
 
-`deposit` - The item used to enter the deposit menu
+### Main menu
 
-`withdraw` - The item use to enter the withdraw menu
+`gui.main-menu.name` - The name used for the main menu.
 
-`xp-stored` - The item used to tell the player how much experience they have in the bank
+`gui.main-menu.deposit` - The item used to enter the deposit menu
 
-`xp-held` - The item used to tell the player how much experience they are holding
+`gui.main-menu.withdraw` - The item use to enter the withdraw menu
 
+`gui.main-menu.xp-stored` - The item used to tell the player how much experience they have in the bank
+
+`gui.main-menu.xp-held` - The item used to tell the player how much experience they are holding
+
+### Deposit menu
+
+`gui.deposit-menu.name` - The name used for the deposit menu
+`gui.deposit-menu.name` - The name used for the deposit menu
+`gui.deposit-menu.name` - The name used for the deposit menu
+
+### Withdraw menu
