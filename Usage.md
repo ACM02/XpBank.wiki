@@ -45,7 +45,13 @@ XpBank comes several commands that let you navigate the features of the plugin. 
 
 `/xpbank pay <player> <amount>` - Pays `<player>` `<amount>` of experience points from your bank to theirs.
 
+`/xpbank help` - Displays a help message with information about `/xpbank`
+
 **Admin commands** - These commands can only be run by operators or players with the permission `xpbank.admin`
+
+`/xpbank adminhelp` - Displays a message with information about the admin commands for XpBank
+
+`/xpbank reload` - Reloads the config values for XpBank (Does **not** enable or disable commands that have been changed in the config file)
 
 `/xpbank set <player> <amount>` - Sets `<player>`'s bank balance to `<amount>`
 
