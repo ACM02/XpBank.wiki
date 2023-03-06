@@ -23,7 +23,8 @@ public static int getBalance(OfflinePlayer p)
 public static int getBalanceLevels(OfflinePlayer p)
 ```
 
-```java/**
+```java
+/**
 * Sets the XpBank balance of a player
 * @param p Player's balance to set
 * @param amount Amount to set the balance to
