@@ -2,6 +2,253 @@
 ***
 XpBank comes with several configuration options which can be edited in the `config.yml` file under the `XpBank` folder located in the `plugins` directory of your server after you run it with XpBank installed.
 
+<details>
+  <summary>Default config.yml file</summary>
+  
+  ```yml
+  # XpBank version 1.11.1
+# Spigot page: https://www.spigotmc.org/resources/xpbank.101132/
+#
+# ----- Placeholders -----
+# The following placeholders will work in the GUI config and in messages:
+# - %MAX_LEVEL_HELD%
+# - %MAX_LEVEL_STORED%
+# - %MAX_XP_HELD%
+# - %MAX_XP_STORED%
+# - %XP_HELD
+# - %XP_STORED%- %TOTAL_XP%
+# - %TOTAL_XP_LEVEL%
+# ----- Config Explanation -----
+# maxXpStored: Maximum amount of xp points a user can store in the xp bank. (Whole number > 0 below 2B)
+# maxXpHeld: Amount of xp points when the bank will stop adding to the player. (Whole number > 0 below 2B)
+# seePlayerBalances: Toggles whether the /xpbal command is enabled
+# topXpCommand: Toggles whether the /topxp command is enabled
+# guiMenu: Toggles whether the plugin will use the gui menu when /xpbank is used.
+# update-message: Toggles whether the plugin will send a message to admins saying an update is available for the plugin
+# notify-on-admin-balance-change: Toggles whether users are sent a message when an admin modifies their balance with admin commands
+# messages.noPermission: Message sent to players when they run a command they do not have permission to use
+# messages.improperUse: Message sent to players when they use improper arguments in a command
+# messages.exeeds-hold-limit: Message sent if a player tries to hold more than the max xp
+# messages.exeeds-store-limit-target: Message sent to player if they're trying to give someone xp but it would push them over the max
+# messages.exceeds-store-limit: Message sent to player if a player tries to store more than the max xp
+# gui.main-menu.name: The name of the main GUI menu
+# gui.deposit-menu.name: The name of the deposit GUI menu
+# gui.withdraw-menu.name: The name of the wihtdrawl GUI menu
+# gui.<menu>.<value>: All other entries of this format are the respective items held in that menu
+# ----- More info -----
+# For more information visit the XpBank wiki at https://github.com/ACM02/XpBank/wiki
+
+maxXpStored: 2000000000
+maxXpHeld: 2000000000
+seePlayerBalances: true
+topXpCommand: true
+guiMenu: true
+update-message: true
+notify-on-admin-balance-change: true
+messages:
+  noPermission: '&cYou don''t have permission to do that'
+  improperUse: '&cImproper usage. Try '
+  exeeds-hold-limit: '&cInvalid amount. That exceeds the maximum xp that can be held.
+    (%MAX_LEVEL_HELD% levels/%MAX_XP_HELD% points)'
+  exeeds-store-limit-target: '&cInvalid amount. That exceeds the maximum xp that can
+    be held by the target. (%MAX_LEVEL_HELD% levels/%MAX_XP_HELD% points)'
+  exceeds-store-limit: '&cInvalid amount. That exceeds the maximum xp that can be
+    stored. (%MAX_LEVEL_STORED% levels/%MAX_XP_STORED% points)'
+gui:
+  withdraw-menu:
+    name: Withdraw
+    25-percent:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_CONCRETE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aWithdraw 25%"}],"text":""}'
+    50-percent:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_CONCRETE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aWithdraw 50%"}],"text":""}'
+    75-percent:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_CONCRETE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aWithdraw 75%"}],"text":""}'
+    100-percent:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_CONCRETE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aWithdraw 100%"}],"text":""}'
+    max:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: EMERALD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aWithdraw max"}],"text":""}'
+    1-level:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_WOOL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aWithdraw 1 level"}],"text":""}'
+    5-levels:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_WOOL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aWithdraw 5 levels"}],"text":""}'
+    10-levels:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_WOOL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aWithdraw 10 levels"}],"text":""}'
+    15-levels:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_WOOL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aWithdraw 15 levels"}],"text":""}'
+  main-menu:
+    name: XpBank
+    deposit:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit XP"}],"text":""}'
+        lore:
+        - '{"extra":[{"text":"&eStore up to %MAX_LEVEL_STORED% levels"}],"text":""}'
+    withdraw:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aWithdraw XP"}],"text":""}'
+        lore:
+        - '{"extra":[{"text":"&eHold up to %MAX_LEVEL_HELD% levels"}],"text":""}'
+    xp-stored:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: EXPERIENCE_BOTTLE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aXp stored"}],"text":""}'
+        lore:
+        - '{"extra":[{"text":"&e%XP_STORED%/%MAX_XP_STORED%"}],"text":""}'
+    xp-held:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: BRICK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aXP held"}],"text":""}'
+        lore:
+        - '{"extra":[{"text":"&e%XP_HELD%/%MAX_XP_HELD%"}],"text":""}'
+  deposit-menu:
+    max:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: EMERALD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit max"}],"text":""}'
+    1-level:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_WOOL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit 1 level"}],"text":""}'
+    5-levels:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_WOOL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit 5 levels"}],"text":""}'
+    10-levels:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_WOOL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit 10 levels"}],"text":""}'
+    15-levels:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_WOOL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit 15 levels"}],"text":""}'
+    name: Deposit
+    25-percent:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_CONCRETE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit 25%"}],"text":""}'
+    50-percent:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_CONCRETE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit 50%"}],"text":""}'
+    75-percent:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_CONCRETE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit 75%"}],"text":""}'
+    100-percent:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_CONCRETE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit 100%"}],"text":""}'
+  ```
+  
+</details>
+
 ## Non-message/Non-item values
 There are 5 values in `config.yml` that control some of the basic functionality of the plugin. They are:
 
@@ -71,13 +318,19 @@ XpBank offers customization for the GUI interface as well. All items in any can 
 `gui.deposit-menu.name` - The name used for the deposit menu
 
 `gui.deposit-menu.25-percent` - The item used to deposit 25% of the player's experience.
+
 `gui.deposit-menu.50-percent` - The item used to deposit 50% of the player's experience.
+
 `gui.deposit-menu.75-percent` - The item used to deposit 75% of the player's experience.
+
 `gui.deposit-menu.100-percent` - The item used to deposit 100% of the player's experience.
 
 `gui.deposit-menu.1-level` - The item used to deposit 1 level of the player's experience.
+
 `gui.deposit-menu.5-levels` - The item used to deposit 5 levels of the player's experience.
+
 `gui.deposit-menu.10-levels` - The item used to deposit 10 levels of the player's experience.
+
 `gui.deposit-menu.15-levels` - The item used to deposit 15 levels of the player's experience.
 
 `gui.deposit-menu.max` - The item used to deposit the maximum experience the player can deposit.
@@ -87,13 +340,19 @@ XpBank offers customization for the GUI interface as well. All items in any can 
 `gui.deposit-menu.name` - The name used for the deposit menu
 
 `gui.withdraw-menu.25-percent` - The item used to deposit 25% of the player's XpBank balance.
+
 `gui.withdraw-menu.50-percent` - The item used to deposit 50% of the player's XpBank balance.
+
 `gui.withdraw-menu.75-percent` - The item used to deposit 75% of the player's XpBank balance.
+
 `gui.withdraw-menu.100-percent` - The item used to deposit 100% of the player's XpBank balance.
 
 `gui.withdraw-menu.1-level` - The item used to withdraw 1 level from the XpBank.
+
 `gui.withdraw-menu.5-levels` - The item used to withdraw 5 levels from the XpBank.
+
 `gui.withdraw-menu.10-levels` - The item used to withdraw 10 levels of from the XpBank.
+
 `gui.withdraw-menu.15-levels` - The item used to withdraw 15 levels of from the XpBank.
 
 `gui.withdraw-menu.max` - The item used to withdraw the maximum experience the player can withdraw.
