@@ -33,6 +33,8 @@ XpBank comes several commands that let you navigate the features of the plugin. 
 
 `/xpbank xpstored` - Outputs the amount of xp you have stored into your chat.
 
+`/xpbank totalxp` - Outputs the amount of xp you have stored plus the xp you are holding into your chat.
+
 `/xpbank deposit <amount> [levels/points]` - Deposits `<amount>` experience points into the bank, or `<amount>` levels into the bank depending on what value is put for `[levels/points]`. If unspecified, experience points will be deposited.
 
 `/xpbank deposit max` - Deposits either all of the experience held by your player, or until the bank is full. 
@@ -58,6 +60,6 @@ XpBank comes several commands that let you navigate the features of the plugin. 
 `/xpbal <player>` - Sends a message to your chat containing `<player>`'s bank balance. This command can be disabled in [configuration](https://github.com/ACM02/XpBank/wiki/Configuration).
 
 ## GUI
-XpBank offers all of the functions of the non-admin `/xpbank` commands in a convenient GUI menu~
+XpBank offers all of the functions of the non-admin `/xpbank` commands in a convenient GUI menu
 
 In the GUI you can find a deposit menu, withdraw menu, and information about how much experience the player is holding and has stored
