@@ -1,4 +1,4 @@
-![XpBank-logo-wiki](https://user-images.githubusercontent.com/45048893/223315258-4d62ed0c-79e8-402c-afe3-231fcfd7cf1e.png)
+![XpBank-logo-wiki](https://user-images.githubusercontent.com/45048893/223315632-e5c8eaca-8859-4c4a-8514-38b093961041.png)
 ***
 ## **Pages**
 [API](https://github.com/ACM02/XpBank/wiki/API)
