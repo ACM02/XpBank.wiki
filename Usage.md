@@ -59,6 +59,8 @@ XpBank comes several commands that let you navigate the features of the plugin. 
 
 `/xpbank remove <player> <amount>` - Removes `<amount>` from `<player>`'s bank balance.
 
+`/xpbank info` - Displays relevant plugin information including current plugin version.
+
 ### /topxp
 `/topxp [amount]` - Displays a list `[amount]` long. A list 10 long is used if `[amount]` is unspecified. This command can be disabled in [configuration](https://github.com/ACM02/XpBank/wiki/Configuration).
 
