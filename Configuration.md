@@ -8,11 +8,11 @@ In any place where there is text you can also use color codes such as `&a` to ch
   <summary>Default config.yml file</summary>
   
   ```yml
-  # XpBank version 1.11.1
+# XpBank version 1.11.2
 # Spigot page: https://www.spigotmc.org/resources/xpbank.101132/
 #
 # ----- Placeholders -----
-# The following placeholders will work in the GUI config and in messages:
+# The following placeholders will work in the GUI config and in messages, along with "_RAW" added to the end:
 # - %MAX_LEVEL_HELD%
 # - %MAX_LEVEL_STORED%
 # - %MAX_XP_HELD%
@@ -57,6 +57,142 @@ messages:
   exceeds-store-limit: '&cInvalid amount. That exceeds the maximum xp that can be
     stored. (%MAX_LEVEL_STORED% levels/%MAX_XP_STORED% points)'
 gui:
+  main-menu:
+    name: XpBank
+    deposit:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GOLD_INGOT
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit XP"}],"text":""}'
+        lore:
+        - '{"extra":[{"text":"&eStore up to %MAX_LEVEL_STORED% levels"}],"text":""}'
+    withdraw:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: IRON_INGOT
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aWithdraw XP"}],"text":""}'
+        lore:
+        - '{"extra":[{"text":"&eHold up to %MAX_LEVEL_HELD% levels"}],"text":""}'
+    held-full:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_STAINED_GLASS_PANE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&eXp held:"}],"text":""}'
+        lore:
+        - '{"extra":[{"text":"&a%XP_HELD%/%MAX_XP_HELD%"}],"text":""}'
+    held-empty:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GRAY_STAINED_GLASS_PANE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&eXp held:"}],"text":""}'
+        lore:
+        - '{"extra":[{"text":"&a%XP_HELD%/%MAX_XP_HELD%"}],"text":""}'
+    stored-full:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_STAINED_GLASS_PANE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&eXp Stored:"}],"text":""}'
+        lore:
+        - '{"extra":[{"text":"&a%XP_STORED%/%MAX_XP_STORED%"}],"text":""}'
+    stored-empty:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GRAY_STAINED_GLASS_PANE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&eXp Stored:"}],"text":""}'
+        lore:
+        - '{"extra":[{"text":"&a%XP_STORED%/%MAX_XP_STORED%"}],"text":""}'
+  deposit-menu:
+    name: Deposit
+    25-percent:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_CONCRETE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit 25%"}],"text":""}'
+    50-percent:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_CONCRETE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit 50%"}],"text":""}'
+    75-percent:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_CONCRETE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit 75%"}],"text":""}'
+    100-percent:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_CONCRETE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit 100%"}],"text":""}'
+    max:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: EMERALD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit max"}],"text":""}'
+    1-level:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_WOOL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit 1 level"}],"text":""}'
+    5-levels:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_WOOL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit 5 levels"}],"text":""}'
+    10-levels:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_WOOL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit 10 levels"}],"text":""}'
+    15-levels:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: GREEN_WOOL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"extra":[{"text":"&aDeposit 15 levels"}],"text":""}'
   withdraw-menu:
     name: Withdraw
     25-percent:
@@ -131,122 +267,6 @@ gui:
         ==: ItemMeta
         meta-type: UNSPECIFIC
         display-name: '{"extra":[{"text":"&aWithdraw 15 levels"}],"text":""}'
-  main-menu:
-    name: XpBank
-    deposit:
-      ==: org.bukkit.inventory.ItemStack
-      v: 3218
-      type: GOLD_BLOCK
-      meta:
-        ==: ItemMeta
-        meta-type: UNSPECIFIC
-        display-name: '{"extra":[{"text":"&aDeposit XP"}],"text":""}'
-        lore:
-        - '{"extra":[{"text":"&eStore up to %MAX_LEVEL_STORED% levels"}],"text":""}'
-    withdraw:
-      ==: org.bukkit.inventory.ItemStack
-      v: 3218
-      type: GOLD_BLOCK
-      meta:
-        ==: ItemMeta
-        meta-type: UNSPECIFIC
-        display-name: '{"extra":[{"text":"&aWithdraw XP"}],"text":""}'
-        lore:
-        - '{"extra":[{"text":"&eHold up to %MAX_LEVEL_HELD% levels"}],"text":""}'
-    xp-stored:
-      ==: org.bukkit.inventory.ItemStack
-      v: 3218
-      type: EXPERIENCE_BOTTLE
-      meta:
-        ==: ItemMeta
-        meta-type: UNSPECIFIC
-        display-name: '{"extra":[{"text":"&aXp stored"}],"text":""}'
-        lore:
-        - '{"extra":[{"text":"&e%XP_STORED%/%MAX_XP_STORED%"}],"text":""}'
-    xp-held:
-      ==: org.bukkit.inventory.ItemStack
-      v: 3218
-      type: BRICK
-      meta:
-        ==: ItemMeta
-        meta-type: UNSPECIFIC
-        display-name: '{"extra":[{"text":"&aXP held"}],"text":""}'
-        lore:
-        - '{"extra":[{"text":"&e%XP_HELD%/%MAX_XP_HELD%"}],"text":""}'
-  deposit-menu:
-    max:
-      ==: org.bukkit.inventory.ItemStack
-      v: 3218
-      type: EMERALD_BLOCK
-      meta:
-        ==: ItemMeta
-        meta-type: UNSPECIFIC
-        display-name: '{"extra":[{"text":"&aDeposit max"}],"text":""}'
-    1-level:
-      ==: org.bukkit.inventory.ItemStack
-      v: 3218
-      type: GREEN_WOOL
-      meta:
-        ==: ItemMeta
-        meta-type: UNSPECIFIC
-        display-name: '{"extra":[{"text":"&aDeposit 1 level"}],"text":""}'
-    5-levels:
-      ==: org.bukkit.inventory.ItemStack
-      v: 3218
-      type: GREEN_WOOL
-      meta:
-        ==: ItemMeta
-        meta-type: UNSPECIFIC
-        display-name: '{"extra":[{"text":"&aDeposit 5 levels"}],"text":""}'
-    10-levels:
-      ==: org.bukkit.inventory.ItemStack
-      v: 3218
-      type: GREEN_WOOL
-      meta:
-        ==: ItemMeta
-        meta-type: UNSPECIFIC
-        display-name: '{"extra":[{"text":"&aDeposit 10 levels"}],"text":""}'
-    15-levels:
-      ==: org.bukkit.inventory.ItemStack
-      v: 3218
-      type: GREEN_WOOL
-      meta:
-        ==: ItemMeta
-        meta-type: UNSPECIFIC
-        display-name: '{"extra":[{"text":"&aDeposit 15 levels"}],"text":""}'
-    name: Deposit
-    25-percent:
-      ==: org.bukkit.inventory.ItemStack
-      v: 3218
-      type: GREEN_CONCRETE
-      meta:
-        ==: ItemMeta
-        meta-type: UNSPECIFIC
-        display-name: '{"extra":[{"text":"&aDeposit 25%"}],"text":""}'
-    50-percent:
-      ==: org.bukkit.inventory.ItemStack
-      v: 3218
-      type: GREEN_CONCRETE
-      meta:
-        ==: ItemMeta
-        meta-type: UNSPECIFIC
-        display-name: '{"extra":[{"text":"&aDeposit 50%"}],"text":""}'
-    75-percent:
-      ==: org.bukkit.inventory.ItemStack
-      v: 3218
-      type: GREEN_CONCRETE
-      meta:
-        ==: ItemMeta
-        meta-type: UNSPECIFIC
-        display-name: '{"extra":[{"text":"&aDeposit 75%"}],"text":""}'
-    100-percent:
-      ==: org.bukkit.inventory.ItemStack
-      v: 3218
-      type: GREEN_CONCRETE
-      meta:
-        ==: ItemMeta
-        meta-type: UNSPECIFIC
-        display-name: '{"extra":[{"text":"&aDeposit 100%"}],"text":""}'
   ```
   
 </details>
@@ -269,7 +289,9 @@ There are 5 values in `config.yml` that control some of the basic functionality 
 `notify-on-admin-balance-change` - Toggles if the plugin notifies users when an admin modifies their balance with admin commands
 
 ## Placeholders
-XpBank has a set of special placeholders that can be used in messages and items in the `config.yml` file. They are:
+XpBank has a set of special placeholders that can be used in messages and items in the `config.yml` file. 
+
+**Note:** `_RAW` can be added to the end of any of these placeholders to give just the number value. As of version 1.12.0 placeholders without `_RAW` will be formatted to have less digits and `K`,`M`, or `B` after for thousands, millions, and billions.
 
 `%MAX_LEVEL_HELD%` - This will be replaced with the value in `maxXpHeld` converted to a number of experience levels.
 
