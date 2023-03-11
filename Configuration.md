@@ -340,9 +340,27 @@ determine which is which and will break
 
 `gui.main-menu.withdraw` - The item use to enter the withdraw menu
 
-`gui.main-menu.xp-stored` - The item used to tell the player how much experience they have in the bank
+`gui.main-menu.held-full` - The item used on the top of the main menu which shows how much experience the user is holding as a percent of the max.
+<details>
 
-`gui.main-menu.xp-held` - The item used to tell the player how much experience they are holding
+<summary>Image</summary> 
+
+![image](https://user-images.githubusercontent.com/45048893/224460413-138817c9-184e-4964-951d-1b1274c3d64f.png)
+
+</details>
+
+`gui.main-menu.held-empty` - The other item used on the top of the main menu which shows how much experience the user is holding as a percent of the max.
+<details>
+
+<summary>Image</summary> 
+
+![image](https://user-images.githubusercontent.com/45048893/224460470-72fe2862-5bce-4a45-b66f-add7f8c37550.png)
+
+</details>
+
+`gui.main-menu.stored-full` - The item used on the top of the main menu which shows how much experience the user has stored as a percent of the max.
+
+`gui.main-menu.stored-empty` - The other item used on the top of the main menu which shows how much experience the user has stored as a percent of the max.
 
 ### Deposit menu
 
