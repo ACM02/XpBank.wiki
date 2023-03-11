@@ -1,6 +1,3 @@
-## Commands
-You've intalled XpBank, great! Now what?
-
 First, let's go over some notation for commands in case you aren't familiar.
 
 A command will be composed of the command itself (ex: `/xpbank`), and a set of arguments.
