@@ -8,7 +8,7 @@ In any place where there is text you can also use color codes such as `&a` to ch
   <summary>Default config.yml file</summary>
   
   ```yml
-# XpBank version 1.11.2
+# XpBank version 1.12.2
 # Spigot page: https://www.spigotmc.org/resources/xpbank.101132/
 #
 # ----- Placeholders -----
@@ -33,6 +33,14 @@ In any place where there is text you can also use color codes such as `&a` to ch
 # messages.exeeds-hold-limit: Message sent if a player tries to hold more than the max xp
 # messages.exeeds-store-limit-target: Message sent to player if they're trying to give someone xp but it would push them over the max
 # messages.exceeds-store-limit: Message sent to player if a player tries to store more than the max xp
+# messages.deposit: Message sent to player when they deposit xp 
+# messages.withdraw: Message sent to player when they withdraw xp
+# messages.player-not-found: Message sent to player when the plugin cannot find the player they specified
+# messages.xp-stored: Message sent to player saying how much xp they have stored
+# messages.xp-held: Message sent to player saying how much xp they are holding
+# messages.no-xp-to-deposit: Message sent to player when they try to deposit but have no xp
+# messages.no-xp-to-withdraw: Message sent to player when they try to withdraw but have no xp in the bank
+# messages.total-xp: Message sent to player saying the total xp they have held and stored
 # gui.main-menu.name: The name of the main GUI menu
 # gui.deposit-menu.name: The name of the deposit GUI menu
 # gui.withdraw-menu.name: The name of the wihtdrawl GUI menu
@@ -56,6 +64,15 @@ messages:
     be held by the target. (%MAX_LEVEL_HELD% levels/%MAX_XP_HELD% points)'
   exceeds-store-limit: '&cInvalid amount. That exceeds the maximum xp that can be
     stored. (%MAX_LEVEL_STORED% levels/%MAX_XP_STORED% points)'
+  deposit: '&aXp deposited. New balance: %XP_STORED%'
+  withdraw: '&aXp withdrawn. New balance: %XP_STORED%'
+  player-not-found: '&cPlayer not found.'
+  xp-stored: '&eYou have %XP_STORED% experience points in the bank. (Enough for level
+    %TOTAL_XP_LEVEL%)'
+  xp-held: '&eYou are holding %XP_HELD% xp'
+  no-xp-to-deposit: '&cYou don''t have any XP to deposit'
+  no-xp-to-withdraw: '&cYou don''t have any XP to withdraw'
+  total-xp: '&eYour total xp held and in the bank is: %TOTAL_XP%'
 gui:
   main-menu:
     name: XpBank
@@ -325,6 +342,22 @@ Several of the messages in XpBank can be customized as well, all of these messag
 `messages.exeeds-store-limit-target` - Message sent to player if they're trying to give someone xp but it would push them over the maximum amount that can be held
 
 `messages.exceeds-store-limit` - Message sent to player if a player tries to store more than the maximum xp
+
+`messages.deposit` - Message sent to player when they deposit experience
+
+`messages.withdraw` - Message sent to player when they withdraw experience
+
+`messages.player-not-found` - Message sent to player when the plugin cannot find the player they specified
+
+`messages.xp-stored` - Message sent to player saying how much xp they have stored
+
+`messages.xp-held`- Message sent to player saying how much xp they are holding
+
+`messages.no-xp-to-deposit` - Message sent to player when they try to deposit but have no xp
+
+`messages.no-xp-to-withdraw` - Message sent to player when they try to withdraw but have no xp in the bank
+
+`messages.total-xp` - Message sent to player saying the total xp they have held and stored
 
 ## GUI
 XpBank offers customization for the GUI interface as well. All items in any can be edited, which includes: (Placeholders can be used in the `display-name` and `lore` of the items, player specific ones can be used in `gui.main-menu.xp-stored` and `gui.main-menuxp-held`)
